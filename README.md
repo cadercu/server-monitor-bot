@@ -19,3 +19,4 @@ A Discord slash-command bot that reports server CPU, RAM, disk, container stats,
 3. Run with:
    python3 bot.py
 
+<img width="414" height="575" alt="image" src="https://github.com/user-attachments/assets/431cd9b5-3d54-464d-8671-46cb9ceb522b" />
